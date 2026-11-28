@@ -10,8 +10,10 @@
   },
   "accounts": [
     {"platform": "小红书", "name": "李贝拉Bela", "caption": "扫码看笔记", "qr_payload": "http://xhslink.com/m/8mYVfzMa1n2"},
-    {"platform": "视频号", "name": "待补充", "caption": "二维码后续提供", "qr_payload": null},
-    {"platform": "微信号", "name": "李贝拉Bela", "caption": "扫码添加朋友", "qr_payload": "https://u.wechat.com/ELrx57MbRsjXrQshCt8Ihn0?s=0"},
-    {"platform": "即刻", "name": "李贝拉Bela", "caption": "扫码来即刻", "qr_payload": "https://okjk.co/Rt5QNz"}
+    {"platform": "视频号", "name": "李贝拉Bela", "caption": "微信扫码看视频", "qr_image": "channels.png"},
+    {"platform": "微信号", "name": "李贝拉Bela", "caption": "扫码添加朋友", "qr_payload": "https://u.wechat.com/EEODvibixNyncMJxxeG--yU?s=2"},
+    {"platform": "即刻", "name": "李贝拉Bela", "caption": "扫码看我的名片", "qr_payload": "https://jike.city/belalee"},
+    {"platform": "公众号", "name": "李贝拉Bela", "caption": "微信扫码读文章", "qr_payload": "http://weixin.qq.com/r/mp/TycgON3E0YCurZlb93Jd"},
+    {"platform": "抖音", "name": "李贝拉Bela", "caption": "抖音扫码看视频", "qr_image": "douyin.png"}
   ]
 }

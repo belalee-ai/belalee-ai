@@ -10,23 +10,24 @@
 | `assets/hero-y2k.webp` | 顶部 Y2K 撕纸封面 |
 | `assets/latest.webp` | Y2K 个人简历网站项目封面 |
 | `assets/bela-skills.webp` | Skills 封面，点击进入 Bela Skills 仓库 |
-| `assets/project-placeholder.svg` | DSH 插件、动效库和自动剪辑工作流共用的占位封面 |
-| `assets/learning.svg` | 内容、教程或文章封面占位 |
+| `assets/knowledge-base.webp` | 知识库入口，排在 Skills 前面，整张图跳转飞书知识库首页 |
+| `assets/dsh.webp`、`assets/motion.webp`、`assets/editing.webp` | DSH 插件、动效库和自动剪辑工作流的项目横幅 |
+| `assets/git-classroom.webp` | 「边做边学」中 Git 与 GitHub 互动课的真实界面 |
 | `assets/follow-y2k-v3.svg` | Y2K 粉色网格二维码长图，主页显示此矢量图 |
-| `assets/follow-y2k-v3.png` | 3200 × 1450 高清长图，供下载与分享 |
+| `assets/follow-y2k-v3.png` | 3200 × 2450 高清长图，供下载与分享 |
 | `assets/y2k/` | 二维码横幅使用的软盘和光盘贴纸 |
-| `assets/accounts/banner.json` | Slogan、主题色、四个平台的名称和二维码链接 |
+| `assets/accounts/` | 横幅配置、视频号和抖音的专用码原图裁切 |
 | `scripts/build_follow_banner.py` | 从配置重新生成矢量长图 |
 | `.github/workflows/update-stats.yml` | 自动刷新主页统计 |
 | `scripts/update_stats.py` | 统计脚本，日常不用修改 |
 
-所有栏目都可以改名、调整顺序、增加或删除。未填的项目文案目前明确显示为待补充。个人封面和账号区已填入自己的素材。
+新增项目时，沿用现有栏目样式，配上实际可访问的项目或教程入口。项目维护约定见 [AGENTS.md](AGENTS.md)。
 
 ## 换成自己的封面
 
 当前个人封面使用 `proc-2-paper.jpg` 的 800 × 450 WebP 版本。近期项目封面使用 `proc-1-desktop.jpg` 的实景截图。上传前将照片与项目封面压缩为 WebP，保持原始构图。
 
-1. 将图片上传到 `assets/`。推荐 JPG、PNG 或 WebP，横幅宽约 1600 像素，项目封面比例约 4:1，个人横幅比例约 10:3。
+1. 将图片上传到 `assets/`。新项目横幅沿用 Skills 的 1600 × 534 WebP，课程实拍保留原比例。
 2. 在 `README.md` 中把对应 `src` 改成实际文件名，例如 `assets/hero-y2k.webp`。不要把 JPG 文件直接改名为 `.svg`。
 3. 把 `alt` 改成图片的简短说明。
 4. 把占位介绍改成自己的内容，并添加项目链接。
@@ -47,11 +48,11 @@
 
 ## 更新全平台账号
 
-主页使用一张长图，固定从左到右排列：**小红书 → 视频号 → 微信号 → 即刻**。Slogan 为「你能在这些平台找到我」，主题玫红为 `#B64F78`。Twitter / X、GitHub、公众号不在此账号展示区。
+主页使用三列账号卡片。第一行是小红书、视频号和微信号，第二行是即刻、公众号和抖音。Slogan 为「你能在这些平台找到我」，主题玫红为 `#B64F78`。X 和 GitHub 的入口在长图下方。
 
-`assets/accounts/banner.json` 保存各平台的二维码原始链接。小红书、微信、即刻均从原二维码解码后重新生成，保持原有目标不变；微信是个人加好友二维码。即刻已重新生成高清矢量二维码，并非放大模糊原图。视频号的 `qr_payload` 暂为 `null`，显示明确的占位，后续替换为真实二维码解码得到的链接。
+`assets/accounts/banner.json` 管理平台名称、说明和二维码。小红书、个人微信、即刻名片和公众号使用原图解码得到的 `qr_payload`。视频号和抖音使用平台专用码，通过 `qr_image` 指向同目录下从原图裁出的 PNG。更换专用码时，请保留完整图案和四周留白。
 
-主页 SVG 内嵌压缩后的贴纸，文字已转为路径，二维码以矢量方块绘制。更新配置后，先生成 SVG，再导出并压缩 3200 × 1450 的 PNG，保持主页与下载版一致。
+主页 SVG 内嵌贴纸和专用码，文字转为路径，标准二维码用矢量方块绘制。更新配置后重新生成 SVG，再按比例导出 3200 像素宽的 PNG。
 
 重新生成（macOS，需 Python 3 和 Homebrew）：
 
@@ -60,12 +61,12 @@ python3 -m venv .venv
 .venv/bin/pip install -r scripts/requirements-design.txt
 .venv/bin/python scripts/build_follow_banner.py --font /path/to/fusion-pixel-12px-proportional-zh_hans.ttf
 # 如果尚未安装：brew install librsvg
-rsvg-convert -w 3200 -h 1450 assets/follow-y2k-v3.svg -o assets/follow-y2k-v3.png
+rsvg-convert -w 3200 assets/follow-y2k-v3.svg -o assets/follow-y2k-v3.png
 ```
 
 横幅统一使用缝合像素 12px 比例版简体中文字体。下载 TTF 压缩包并解压，将对应字体路径传给 `--font`。[字体发布页](https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.10.25)
 
-修改后应解码成品中的三个（或补全后四个）二维码，逐一核对目标链接。README 的首屏封面下方设有账号区，包含二维码、小红书、即刻、X、更多开源项目链接和微信号。更新账号时同步核对相应链接与文字。
+修改后应解码成品中的四个标准二维码，逐一核对目标链接。视频号和抖音专用码分别用微信和抖音核对。更新账号时同步核对 README 中的链接与文字。
 
 主页只展示公开账号信息，不包含表格中的绑定手机号、运营商、登录邮箱等管理信息。
 
