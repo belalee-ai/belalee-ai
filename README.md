@@ -36,7 +36,7 @@
 
 ## 知识库
 
-<a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><img src="assets/knowledge-base.webp" alt="知识库 · 打开李贝拉Bela的飞书知识星球" width="100%" /></a>
+<a href="https://belalee-ai.feishu.cn/wiki/space/7702472209621077017"><img src="assets/knowledge-base.webp" alt="知识库 · 打开李贝拉Bela的飞书知识星球" width="100%" /></a>
 
 我把自己的 AI 产品观察、动手做工具的笔记和直播课件收在这里。首页可以公开浏览，部分笔记和课件需要飞书阅读权限。
 
