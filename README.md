@@ -21,7 +21,7 @@
 <!-- STATS-START -->
 [![Total Stars](https://img.shields.io/badge/Total%20Stars-8-FFD93D?style=flat&logo=github&logoColor=white)](https://github.com/belalee-ai)
 [![Followers](https://img.shields.io/badge/Followers-2-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/belalee-ai?tab=followers)
-[![Public Repos](https://img.shields.io/badge/Public%20Repos-11-2EA44F?style=flat&logo=github&logoColor=white)](https://github.com/belalee-ai?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/Public%20Repos-12-2EA44F?style=flat&logo=github&logoColor=white)](https://github.com/belalee-ai?tab=repositories)
 <!-- STATS-END -->
 
 ## 最近在做
