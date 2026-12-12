@@ -25,6 +25,7 @@ class Artwork(HTMLParser):
         self.links = []
         self.images = []
         self.sources = []
+        self.destinations = []
         self.errors = []
         self.current = None
 
@@ -44,8 +45,8 @@ class Artwork(HTMLParser):
                 self.errors.append(f"Missing alt at line {self.getpos()[0]}")
             if not src.startswith(CDN):
                 self.errors.append(f"Check image location at line {self.getpos()[0]}")
-            if self.images and not self.current:
-                self.errors.append(f"Unlinked artwork at line {self.getpos()[0]}")
+            if self.images:  # The personal site cover is a preview until launch.
+                self.destinations.append((self.current, self.getpos()[0]))
             self.images.append(src)
 
     def handle_endtag(self, tag):
@@ -64,7 +65,14 @@ def inspect_readme(text):
         start, end = (f"<!-- {section}-{s} -->" for s in ("START", "END"))
         if text.count(start) != 1 or text.count(end) != 1 or text.find(start) >= text.find(end):
             errors.append(f"Check the {section} markers")
-    links = page.links + re.findall(r"\]\(([^)\s]+)\)", text)
+    text_links = re.findall(r"\]\(([^)\s]+)\)", text)
+    # HTML cards and Markdown text links must stay in sync when a project moves.
+    for href, line in page.destinations:
+        if not href:
+            errors.append(f"Unlinked artwork at line {line}")
+        elif href not in text_links:
+            errors.append(f"Missing matching text link for artwork at line {line}")
+    links = page.links + text_links
     headings = set(re.findall(r"^## (.+)$", text, re.M))
     for url in links:
         if url.startswith("#"):

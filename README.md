@@ -1,33 +1,33 @@
 <!-- 维护和发布步骤见 MAINTENANCE.md。个人网站上线后再给封面加链接。 -->
 
-<picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-bela-0c5b0d51e4.webp"><img src="https://cdn.belaleeai.com/github-profile/bela-29925a0a7e.webp" alt="李贝拉 Bela · AI 科技创作者 · 向未来多走半步 · 个人网站 belalee.com 筹备中" width="100%"></picture>
+<picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-bela-0c5b0d51e4.webp"><img src="https://cdn.belaleeai.com/github-profile/bela-29925a0a7e.webp" alt="李贝拉 Bela · AI 科技创作者 · 向未来多走半步 · 个人网站 belalee.com 筹备中" width="100%"></picture>
 
 <p align="center">
   <a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><b>知识库</b></a>  ·  <a href="#自媒体账号"><b>联系</b></a>  ·  <a href="https://github.com/belalee-ai/bela-skills"><b>Skills</b></a>  ·  <a href="https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh"><b>课件</b></a>  ·  <a href="#最近在做"><b>作品</b></a>
 </p>
 
-<a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-knowledge-rsi-b14951ba8d.webp"><img src="https://cdn.belaleeai.com/github-profile/knowledge-rsi-285e9d7479.webp" alt="飞书知识库 · 李贝拉Bela｜知识RSI · 查看最近 7 天收录的精选文章" width="100%"></picture></a>
+<a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-knowledge-rsi-b14951ba8d.webp"><img src="https://cdn.belaleeai.com/github-profile/knowledge-rsi-285e9d7479.webp" alt="飞书知识库 · 李贝拉Bela｜知识RSI · 查看最近 7 天收录的精选文章" width="100%"></picture></a>
 
-每天读到想转给朋友的文章，我都收进[**飞书知识库**](https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg)。从最近一周的 AI 实测、产品观察和创作教程看起吧。
+我的[**飞书知识库**](https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg)里有 AI 实测、产品观察和创作教程。先看看这周我收藏了什么。
 
 ## 自媒体账号
 
 <!-- ACCOUNTS-START -->
 <p align="center">
-  <a href="https://www.xiaohongshu.com/user/profile/6a1f9a8b0000000008009003"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-xhs-ef888d5e88.webp"><img src="https://cdn.belaleeai.com/github-profile/on-xhs-4380885267.webp" alt="小红书 · 李贝拉Bela，打开主页" width="32%"></picture></a>
-  <a href="https://cdn.belaleeai.com/github-profile/scan-channels-f42f601b09.webp"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-channels-ca8ec849ba.webp"><img src="https://cdn.belaleeai.com/github-profile/on-channels-f2f6f5b514.webp" alt="视频号 · 李贝拉Bela，打开高清二维码" width="32%"></picture></a>
-  <a href="https://cdn.belaleeai.com/github-profile/scan-wechat-42d34fee4e.webp"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-wechat-d58a05ae9d.webp"><img src="https://cdn.belaleeai.com/github-profile/on-wechat-cd4e88a1d3.webp" alt="微信号 · belaleeAI，打开高清二维码" width="32%"></picture></a>
+  <a href="https://www.xiaohongshu.com/user/profile/6a1f9a8b0000000008009003"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-xhs-ef888d5e88.webp"><img src="https://cdn.belaleeai.com/github-profile/on-xhs-4380885267.webp" alt="小红书 · 李贝拉Bela，打开主页" width="32%"></picture></a>
+  <a href="https://cdn.belaleeai.com/github-profile/scan-channels-f42f601b09.webp"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-channels-ca8ec849ba.webp"><img src="https://cdn.belaleeai.com/github-profile/on-channels-f2f6f5b514.webp" alt="视频号 · 李贝拉Bela，打开高清二维码" width="32%"></picture></a>
+  <a href="https://cdn.belaleeai.com/github-profile/scan-wechat-42d34fee4e.webp"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-wechat-d58a05ae9d.webp"><img src="https://cdn.belaleeai.com/github-profile/on-wechat-cd4e88a1d3.webp" alt="微信号 · belaleeAI，打开高清二维码" width="32%"></picture></a>
 <br>
-  <a href="https://m.okjike.com/users/FBA3136A-3617-4298-BB69-5F24833BEE35"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-jike-ff4ac93da5.webp"><img src="https://cdn.belaleeai.com/github-profile/on-jike-03509975a0.webp" alt="即刻 · 李贝拉Bela，打开主页" width="32%"></picture></a>
-  <a href="https://weixin.qq.com/r/mp/TycgON3E0YCurZlb93Jd"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-mp-d19114e833.webp"><img src="https://cdn.belaleeai.com/github-profile/on-mp-65e5408bfc.webp" alt="公众号 · 李贝拉Bela，打开主页" width="32%"></picture></a>
-  <a href="https://www.douyin.com/user/MS4wLjABAAAAtydGSOya4EvbrVUJE8TH9kTrfJ55BDu1odubXgfhMeHluiP-xLySR-q8dZYRispR"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-douyin-1f0d4e3b9a.webp"><img src="https://cdn.belaleeai.com/github-profile/on-douyin-5be1b8050a.webp" alt="抖音 · 李贝拉Bela，打开主页" width="32%"></picture></a>
+  <a href="https://m.okjike.com/users/FBA3136A-3617-4298-BB69-5F24833BEE35"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-jike-ff4ac93da5.webp"><img src="https://cdn.belaleeai.com/github-profile/on-jike-03509975a0.webp" alt="即刻 · 李贝拉Bela，打开主页" width="32%"></picture></a>
+  <a href="https://cdn.belaleeai.com/github-profile/scan-mp-ca84a65b05.webp"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-mp-e8d8d5ee49.webp"><img src="https://cdn.belaleeai.com/github-profile/on-mp-370b309ef5.webp" alt="公众号 · 李贝拉Bela，打开高清二维码" width="32%"></picture></a>
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAtydGSOya4EvbrVUJE8TH9kTrfJ55BDu1odubXgfhMeHluiP-xLySR-q8dZYRispR"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-douyin-1f0d4e3b9a.webp"><img src="https://cdn.belaleeai.com/github-profile/on-douyin-5be1b8050a.webp" alt="抖音 · 李贝拉Bela，打开主页" width="32%"></picture></a>
 <br>
-  <a href="https://space.bilibili.com/3707032995629155"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-bilibili-6391bd70a2.webp"><img src="https://cdn.belaleeai.com/github-profile/on-bilibili-b0b948f1e8.webp" alt="哔哩哔哩 · 李贝拉Bela，打开主页" width="32%"></picture></a>
-  <a href="https://x.com/belalee_ai"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-x-2566e58686.webp"><img src="https://cdn.belaleeai.com/github-profile/on-x-46aea459c8.webp" alt="X / 推特 · @belalee_ai，打开主页" width="32%"></picture></a>
-  <a href="https://www.youtube.com/results?search_query=%E6%9D%8E%E8%B4%9D%E6%8B%89Bela"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-youtube-248af674bd.webp"><img src="https://cdn.belaleeai.com/github-profile/on-youtube-590d53c41a.webp" alt="YouTube · 李贝拉Bela，按名称搜索" width="32%"></picture></a>
+  <a href="https://space.bilibili.com/3707032995629155"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-bilibili-6391bd70a2.webp"><img src="https://cdn.belaleeai.com/github-profile/on-bilibili-b0b948f1e8.webp" alt="哔哩哔哩 · 李贝拉Bela，打开主页" width="32%"></picture></a>
+  <a href="https://x.com/belalee_ai"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-x-2566e58686.webp"><img src="https://cdn.belaleeai.com/github-profile/on-x-46aea459c8.webp" alt="X / 推特 · @belalee_ai，打开主页" width="32%"></picture></a>
+  <a href="https://www.youtube.com/results?search_query=%E6%9D%8E%E8%B4%9D%E6%8B%89Bela"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-on-youtube-248af674bd.webp"><img src="https://cdn.belaleeai.com/github-profile/on-youtube-590d53c41a.webp" alt="YouTube · 李贝拉Bela，按名称搜索" width="32%"></picture></a>
 </p>
 
-💬 **belaleeAI** · [✉️ 邮件](mailto:lwh1517880@gmail.com) · [📷 扫码](https://cdn.belaleeai.com/github-profile/all-codes-d9e2a50948.png)
+💬 微信 **belaleeAI** · [✉️ 邮件](mailto:lwh1517880@gmail.com) · [📷 扫码](https://cdn.belaleeai.com/github-profile/all-codes-d9e2a50948.png)
 
 <details>
 <summary>展开全部账号链接</summary>
@@ -36,7 +36,7 @@
 [🎥 视频号 · 李贝拉Bela（微信扫码）](https://cdn.belaleeai.com/github-profile/scan-channels-f42f601b09.webp)<br>
 [💬 微信号 · belaleeAI（添加朋友）](https://cdn.belaleeai.com/github-profile/scan-wechat-42d34fee4e.webp)<br>
 [⚡ 即刻 · 李贝拉Bela](https://m.okjike.com/users/FBA3136A-3617-4298-BB69-5F24833BEE35)<br>
-[📰 公众号 · 李贝拉Bela](https://weixin.qq.com/r/mp/TycgON3E0YCurZlb93Jd)<br>
+[📰 公众号 · 李贝拉Bela（微信扫码）](https://cdn.belaleeai.com/github-profile/scan-mp-ca84a65b05.webp)<br>
 [🎵 抖音 · 李贝拉Bela（抖音号 66582923156）](https://www.douyin.com/user/MS4wLjABAAAAtydGSOya4EvbrVUJE8TH9kTrfJ55BDu1odubXgfhMeHluiP-xLySR-q8dZYRispR)<br>
 [📺 哔哩哔哩 · 李贝拉Bela](https://space.bilibili.com/3707032995629155)<br>
 [🐦 X / 推特 · @belalee_ai](https://x.com/belalee_ai)<br>
@@ -49,13 +49,13 @@
 ## 创作工具与直播课件
 
 <p align="center">
-  <a href="https://github.com/belalee-ai/bela-skills"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-bela-skills-73e837b6c8.webp"><img src="https://cdn.belaleeai.com/github-profile/bela-skills-109c3b3666.webp" alt="Bela Skills · 查看我剪视频、画漫画、做字体的 Agent Skills 和安装方法" width="49%"></picture></a>
-  <a href="https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh"><picture><source media="(max-width: 620px)" srcset="https://cdn.belaleeai.com/github-profile/small-live-class-8b4366559b.webp"><img src="https://cdn.belaleeai.com/github-profile/live-class-a039a3441c.webp" alt="小红书直播课件 · 按场次翻阅 AI 实操讲义和 PDF" width="49%"></picture></a>
+  <a href="https://github.com/belalee-ai/bela-skills"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-bela-skills-73e837b6c8.webp"><img src="https://cdn.belaleeai.com/github-profile/bela-skills-109c3b3666.webp" alt="Bela Skills · 查看我剪视频、画漫画、做字体的 Agent Skills 和安装方法" width="49%"></picture></a>
+  <a href="https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-live-class-8b4366559b.webp"><img src="https://cdn.belaleeai.com/github-profile/live-class-a039a3441c.webp" alt="小红书直播课件 · 按场次翻阅 AI 实操讲义和 PDF" width="49%"></picture></a>
 </p>
 
-🧰 [**Bela Skills**](https://github.com/belalee-ai/bela-skills)　我把剪口播、画漫画、做手写字体的流程整理成了 Skills。
+🧰 [**Bela Skills**](https://github.com/belalee-ai/bela-skills)　用来剪口播、画漫画，还能把你的手写字做成字体。
 
-🎥 [**小红书直播课件**](https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh)　跟着讲义做一个会动的作品集，或试试[第一堂 Git 互动课](https://github.com/belalee-ai/bela-know-git-and-github)。
+🎥 [**小红书直播课件**](https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh)　跟着我做一份会动的作品集，或试试[第一堂 Git 互动课](https://github.com/belalee-ai/bela-know-git-and-github)。
 
 ## 最近在做
 
@@ -68,13 +68,13 @@
 
 <a href="https://motion-demo.belaleeai.com/"><img src="https://cdn.belaleeai.com/github-profile/bela-motion-c0388fe603.svg" alt="Bela Motion 动效库 · 预览 297 个动效，试试图中的 125 号「立方错层」" width="100%"></a>
 
-我想让字幕一个字一个字地弹起来，该怎么跟 AI 说？搜「011」试试字幕，搜「125」玩这组方块。
+想让字幕逐字弹跳？搜「011」调节奏，或搜「125」玩上面这组方块。
 
 [🎛️ **试试 Bela Motion**](https://motion-demo.belaleeai.com/) · [源码](https://github.com/belalee-ai/bela-motion)
 
 <a href="https://y2k-resume.belaleeai.com/?intro=1"><img src="https://cdn.belaleeai.com/github-profile/y2k-resume-cb9d5850a3.webp" alt="Y2K 互动简历 · 按下粉色电脑的电源，翻开我的电子杂志" width="100%"></a>
 
-我把简历改了三版，最后做成一本电子杂志。按下粉色电脑的电源，去「作品」那页看短片、翻明信片。
+我把第三版简历做成了电子杂志。按下电源，去「作品」页看短片、翻明信片。
 
 [💗 **互动简历**](https://y2k-resume.belaleeai.com/?intro=1) · [翻杂志](https://y2k-resume.belaleeai.com/room) · [改版记录](https://github.com/belalee-ai/belalee-ai/blob/main/projects/y2k-resume/README.md)
 <!-- WORKS-END -->
