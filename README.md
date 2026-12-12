@@ -26,13 +26,13 @@
 
 ## 最近在做
 
-<a href="https://belalee-website.vercel.app/"><img src="assets/latest.webp" alt="Y2K 风格个人简历网站，右侧展示复古桌面和粉色窗口的真实项目截图" width="100%" /></a>
+<a href="https://y2k-resume.belaleeai.com/"><img src="assets/latest.webp" alt="Y2K 互动简历的初版桌面，点击进入新版电子杂志" width="100%" /></a>
 
-**Y2K 风格个人简历网站**
+**Y2K 互动简历 · 把简历装进一台粉色电脑**
 
-我想把简历做成一份可以逛的电子杂志。打开网站，从复古电脑桌面进入，用粉色窗口翻看我的经历、作品和联系方式。现在正在打磨撕纸拼贴、数码贴纸和页面转场，让每个章节都像杂志里的一页。
+从上图的复古桌面，到一面贴满作品的纸墙，我改了三版，终于把简历做成了一本能翻的电子杂志。按下电源，穿过撕开的屏幕。翻到「作品」那页，可以放一支短片，逛一组明信片，也可以试试我做的「硅基嘴替」。
 
-[💿 逛逛我的简历网站 →](https://belalee-website.vercel.app/) · [查看项目源码](https://github.com/belalee-ai/belalee-website)
+[💿 逛逛我的简历网站 →](https://y2k-resume.belaleeai.com/) · [看三次改版和实机截图](https://github.com/belalee-ai/belalee-ai/blob/main/projects/y2k-resume/README.md)
 
 ## 知识库
 
@@ -66,11 +66,11 @@
 
 ## 动效库
 
-<a href="https://belalee-ai.github.io/bela-motion/"><img src="assets/motion.webp" alt="Bela Motion · 在线预览和调节动效" width="100%" /></a>
+<a href="https://motion-demo.belaleeai.com/"><img src="assets/motion.webp" alt="Bela Motion · 在线预览和调节动效" width="100%" /></a>
 
 想给字幕加一个弹跳、让数字滚动出现，先在 Bela Motion 里看它动起来。297 个示例按 30 类动作整理，可以自己调节节奏，选好后复制提示词，或复用对应的 React / Remotion 组件。
 
-[🎛️ 试一个动效 →](https://belalee-ai.github.io/bela-motion/) · [查看源码](https://github.com/belalee-ai/bela-motion)
+[🎛️ 试一个动效 →](https://motion-demo.belaleeai.com/) · [查看源码](https://github.com/belalee-ai/bela-motion)
 
 ## 自动剪辑工作流
 

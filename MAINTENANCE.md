@@ -8,7 +8,8 @@
 | --- | --- |
 | `README.md` | 主页文案、项目顺序、图片引用和所有可点击链接 |
 | `assets/hero-y2k.webp` | 顶部 Y2K 撕纸封面 |
-| `assets/latest.webp` | Y2K 个人简历网站项目封面 |
+| `assets/latest.webp` | Y2K 简历初版桌面横幅，图片和文字都链接到 [互动简历](https://y2k-resume.belaleeai.com/) |
+| [`projects/y2k-resume/README.md`](projects/y2k-resume/README.md) | 公开作品介绍，只放线上可见的内容。四张实机截图来自 `cdn.belaleeai.com/y2k-resume/preview/`，改版时同步图文 |
 | `assets/bela-skills.webp` | Skills 封面，点击进入 Bela Skills 仓库 |
 | `assets/knowledge-base.webp` | 知识库入口，排在 Skills 前面，整张图跳转飞书知识库首页 |
 | `assets/dsh.webp`、`assets/motion.webp`、`assets/editing.webp` | DSH 插件、动效库和自动剪辑工作流的项目横幅 |
@@ -20,6 +21,8 @@
 | `scripts/build_follow_banner.py` | 从配置重新生成矢量长图 |
 | `.github/workflows/update-stats.yml` | 自动刷新主页统计 |
 | `scripts/update_stats.py` | 统计脚本，日常不用修改 |
+
+动效库的横幅和体验入口都指向 [Bela Motion](https://motion-demo.belaleeai.com/)，源码链接指向 [bela-motion](https://github.com/belalee-ai/bela-motion)。
 
 新增项目时，沿用现有栏目样式，配上实际可访问的项目或教程入口。项目维护约定见 [AGENTS.md](AGENTS.md)。
 
