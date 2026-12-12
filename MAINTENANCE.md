@@ -8,7 +8,7 @@
 | --- | --- |
 | 个人网站上线 | 核对最终域名，换掉写着「个人站筹备中」的封面，给整图加链接。预告文字为 `belalee.com`，目前的作品和 CDN 用 `belaleeai.com` 的子域名 |
 | 更新飞书入口 | 一起改导航、横幅和介绍中的[知识库链接](https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg)，从未登录的浏览器验证 |
-| 更新账号 | 找 `ACCOUNTS-START`，改卡片、折叠清单和需要更换的高清码 |
+| 更新账号 | 找 `ACCOUNTS-START`，改桌面和手机卡片、折叠清单和相关高清码 |
 | 上架 Skill 或课件 | [Skills](https://github.com/belalee-ai/bela-skills) 和[直播课件目录](https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh) 会各自更新。新增内容一般不必改首页 |
 | 加作品 | 在 `WORKS-START` 后插入新横幅、介绍和体验链接。每个项目单独一组 |
 | 更新简历的幕后记录 | 编辑 [三次改版和实机截图](projects/y2k-resume/README.md)，原有实拍资源在 `y2k-resume/preview/` |
@@ -44,6 +44,8 @@ cp project.webp "project-$digest.webp"
 
 ## 更新社交账号和二维码
 
+- 封面、知识库、Skills、直播课件和九个社交入口使用 `<picture>`。窗口宽度不超过 620 像素时，浏览器取 `source` 的 `srcset`，其余情况取 `img` 的 `src`。替换时同时检查两套图。不需要额外小图的新作品，使用上面的普通模板即可。
+- 桌面保留能直接扫描的首排二维码，手机卡片放大平台图标，点击可直接跳转或看高清大图。卡片下的「扫码」打开六张码的合图。
 - 主页每行三张独立卡片，桌面和手机都可点。小红书、视频号、微信号在第一排。视频号和微信号点击打开各自大图。第二排是即刻、公众号、抖音，第三排是哔哩哔哩、X 和 YouTube。
 - 在确认 YouTube 主页前保留明确标注的同名搜索。拿到频道地址后同时更换搜索卡片和文字链接。
 - 标准码从原件解码后重建，四周至少保留四个模块的白边。视频号保留微信专用码原图和头像，按比例缩放。更新时检查单独卡片、高清图与合图的扫码结果，使用平台 App 实测。

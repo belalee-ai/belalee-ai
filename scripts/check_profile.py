@@ -24,6 +24,7 @@ class Artwork(HTMLParser):
         super().__init__()
         self.links = []
         self.images = []
+        self.sources = []
         self.errors = []
         self.current = None
 
@@ -32,6 +33,11 @@ class Artwork(HTMLParser):
         if tag == "a":
             self.current = data.get("href") or ""
             self.links.append(self.current)
+        if tag == "source":
+            src = data.get("srcset") or ""
+            if not src.startswith(CDN):
+                self.errors.append(f"Check compact image at line {self.getpos()[0]}")
+            self.sources.append(src)
         if tag == "img":
             src = data.get("src") or ""
             if not (data.get("alt") or "").strip():
@@ -66,7 +72,7 @@ def inspect_readme(text):
                 errors.append(f"Missing section {url}")
         elif not url.startswith(("https://", "mailto:")):
             errors.append(f"Check destination {url!r}")
-    objects = {url[len(CDN):] for url in links + page.images if url.startswith(CDN)}
+    objects = {url[len(CDN):] for url in links + page.images + page.sources if url.startswith(CDN)}
     for key in sorted(objects):
         if not KEY.fullmatch(key):
             errors.append(f"Expected a versioned object name for {key}")
