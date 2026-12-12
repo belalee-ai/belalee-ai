@@ -72,15 +72,15 @@ def compact(number):
 def stats_block(owner, stars, followers, repos):
     profile = f"https://github.com/{owner}"
     badges = [
-        ("Total Stars", compact(stars), "FFD93D", profile),
-        ("Followers", compact(followers), "4C8BF5", profile + "?tab=followers"),
-        ("Public Repos", str(repos), "2EA44F", profile + "?tab=repositories"),
+        ("Total Stars", compact(stars), "FFABCA", profile),
+        ("Followers", compact(followers), "E4C6FA", profile + "?tab=followers"),
+        ("Public Repos", str(repos), "BCDFFF", profile + "?tab=repositories"),
     ]
     lines = [START]
     for label, value, color, target in badges:
         image = (
             f"https://img.shields.io/badge/{quote(label, safe='')}-{value}-{color}"
-            "?style=flat&logo=github&logoColor=white"
+            "?style=flat&logo=github&logoColor=white&labelColor=35182F"
         )
         lines.append(f"[![{label}]({image})]({target})")
     lines.append(END)

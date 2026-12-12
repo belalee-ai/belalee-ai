@@ -1,109 +1,66 @@
-# 主页维护指南
+# Bela 的主页维护指南
 
-这个公开仓库名为 `belalee-ai`，与 GitHub 用户名一致。GitHub 会把根目录的 `README.md` 显示到 [个人主页](https://github.com/belalee-ai)。本地目录为 `/Users/zhoumenglin/github/belalee-ai`。
+[个人主页](https://github.com/belalee-ai) 展示同名公开仓库 `belalee-ai/belalee-ai` 的 [README.md](README.md)。日常改文案、跳转目标或内容顺序，直接编辑这个文件即可。提交到 `main` 后刷新主页查看。
 
-## 日常只需要维护这些文件
+## 从哪里改
 
-| 文件或目录 | 用途 |
+| 想做的事 | 操作 |
 | --- | --- |
-| `README.md` | 主页文案、项目顺序、图片引用和所有可点击链接 |
-| `assets/hero-y2k.webp` | 顶部 Y2K 撕纸封面 |
-| `assets/latest.webp` | Y2K 简历初版桌面横幅，图片和文字都链接到 [互动简历](https://y2k-resume.belaleeai.com/) |
-| [`projects/y2k-resume/README.md`](projects/y2k-resume/README.md) | 公开作品介绍，只放线上可见的内容。四张实机截图来自 `cdn.belaleeai.com/y2k-resume/preview/`，改版时同步图文 |
-| `assets/bela-skills.webp` | Skills 封面，点击进入 Bela Skills 仓库 |
-| `assets/knowledge-base.webp` | 知识库入口，排在 Skills 前面，整张图跳转飞书知识库首页 |
-| `assets/dsh.webp`、`assets/motion.webp`、`assets/editing.webp` | DSH 插件、动效库和自动剪辑工作流的项目横幅 |
-| `assets/git-classroom.webp` | 「边做边学」中 Git 与 GitHub 互动课的真实界面 |
-| `assets/follow-y2k-v3.svg` | Y2K 粉色网格二维码长图，主页显示此矢量图 |
-| `assets/follow-y2k-v3.png` | 3200 × 2450 高清长图，供下载与分享 |
-| `assets/y2k/` | 二维码横幅使用的软盘和光盘贴纸 |
-| `assets/accounts/` | 横幅配置、视频号和抖音的专用码原图裁切 |
-| `scripts/build_follow_banner.py` | 从配置重新生成矢量长图 |
-| `.github/workflows/update-stats.yml` | 自动刷新主页统计 |
-| `scripts/update_stats.py` | 统计脚本，日常不用修改 |
+| 个人网站上线 | 核对最终域名，换掉写着「个人站筹备中」的封面，给整图加链接。预告文字为 `belalee.com`，目前的作品和 CDN 用 `belaleeai.com` 的子域名 |
+| 更新飞书入口 | 一起改导航、横幅和介绍中的[知识库链接](https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg)，从未登录的浏览器验证 |
+| 更新账号 | 找 `ACCOUNTS-START`，改卡片、折叠清单和需要更换的高清码 |
+| 上架 Skill 或课件 | [Skills](https://github.com/belalee-ai/bela-skills) 和[直播课件目录](https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh) 会各自更新。新增内容一般不必改首页 |
+| 加作品 | 在 `WORKS-START` 后插入新横幅、介绍和体验链接。每个项目单独一组 |
+| 更新简历的幕后记录 | 编辑 [三次改版和实机截图](projects/y2k-resume/README.md)，原有实拍资源在 `y2k-resume/preview/` |
+| 更新 GitHub 原生置顶 | 在个人主页的 Pinned 区点 Customize your pins，选择想展示的公开项目 |
 
-动效库的横幅和体验入口都指向 [Bela Motion](https://motion-demo.belaleeai.com/)，源码链接指向 [bela-motion](https://github.com/belalee-ai/bela-motion)。
+## 加一件作品
 
-新增项目时，沿用现有栏目样式，配上实际可访问的项目或教程入口。项目维护约定见 [AGENTS.md](AGENTS.md)。
+先做一张 **2000 × 584** 的画稿，导出约 **1600 × 467** 的 WebP。左侧放标题和一句话，右侧放真实场景。用小屏查看标题，保留项目本身的视觉特点。矢量动画只用自包含的 SVG，默认画面要完整，动画放在 `prefers-reduced-motion: no-preference` 条件下。
 
-## 换成自己的封面
-
-当前个人封面使用 `proc-2-paper.jpg` 的 800 × 450 WebP 版本。近期项目封面使用 `proc-1-desktop.jpg` 的实景截图。上传前将照片与项目封面压缩为 WebP，保持原始构图。
-
-1. 将图片上传到 `assets/`。新项目横幅沿用 Skills 的 1600 × 534 WebP，课程实拍保留原比例。
-2. 在 `README.md` 中把对应 `src` 改成实际文件名，例如 `assets/hero-y2k.webp`。不要把 JPG 文件直接改名为 `.svg`。
-3. 把 `alt` 改成图片的简短说明。
-4. 把占位介绍改成自己的内容，并添加项目链接。
-
-图片也可以直接点击：
-
-```html
-<a href="https://github.com/belalee-ai/你的仓库名">
-  <img src="assets/你的封面.webp" alt="项目名称与一句话介绍" width="100%" />
-</a>
-```
-
-文字链接写法：
+复制下方结构，将示例地址、文件名和文字换成真实值。线上体验和源码分别给入口。如果源码未公开，可只保留体验链接。
 
 ```markdown
-[查看项目 →](https://github.com/belalee-ai/你的仓库名)
+<a href="https://example.com/"><img src="https://cdn.belaleeai.com/github-profile/project-0123456789.webp" alt="作品名 · 点图打开在线体验" width="100%"></a>
+
+介绍一个你想解决的问题，告诉读者点进去可以先试哪一步。
+
+[✨ **在线体验**](https://example.com/) · [源码](https://github.com/OWNER/REPO)
 ```
 
-## 更新全平台账号
+## 上传和替换图片
 
-主页使用三列账号卡片。第一行是小红书、视频号和微信号，第二行是即刻、公众号和抖音。Slogan 为「你能在这些平台找到我」，主题玫红为 `#B64F78`。X 和 GitHub 的入口在长图下方。
-
-`assets/accounts/banner.json` 管理平台名称、说明和二维码。小红书、个人微信、即刻名片和公众号使用原图解码得到的 `qr_payload`。视频号和抖音使用平台专用码，通过 `qr_image` 指向同目录下从原图裁出的 PNG。更换专用码时，请保留完整图案和四周留白。
-
-主页 SVG 内嵌贴纸和专用码，文字转为路径，标准二维码用矢量方块绘制。更新配置后重新生成 SVG，再按比例导出 3200 像素宽的 PNG。
-
-重新生成（macOS，需 Python 3 和 Homebrew）：
+新图都放在 Cloudflare R2 公开桶 `belaleeai-public` 的 `github-profile/` 目录。这个目录只放适合公开展示的成品。上传前压缩图片，保留二维码的清晰边缘。用文件内容的 SHA-256 前 10 位命名，可避免浏览器或 GitHub 的旧缓存。
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -r scripts/requirements-design.txt
-.venv/bin/python scripts/build_follow_banner.py --font /path/to/fusion-pixel-12px-proportional-zh_hans.ttf
-# 如果尚未安装：brew install librsvg
-rsvg-convert -w 3200 assets/follow-y2k-v3.svg -o assets/follow-y2k-v3.png
+# 在素材目录中运行。把 project.webp 换成实际文件。
+digest=$(shasum -a 256 project.webp | cut -c1-10)
+cp project.webp "project-$digest.webp"
 ```
 
-横幅统一使用缝合像素 12px 比例版简体中文字体。下载 TTF 压缩包并解压，将对应字体路径传给 `--font`。[字体发布页](https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.10.25)
+1. 在 R2 对象列表进入 `github-profile/`，上传带摘要的文件，保留旧图供历史版本使用。
+2. 打开 `https://cdn.belaleeai.com/github-profile/文件名`，检查图片内容。README 的 `src` 填这个公开地址，`href` 填访客点击后应到达的位置。
+3. 在仓库根目录运行 `python3 scripts/check_profile.py --online`。它检查栏目标记、页内导航、图片说明、公开响应、文件类型和摘要。省略 `--online` 可以只在本地检查结构。外部平台上的账号归属仍需人工核对。
 
-修改后应解码成品中的四个标准二维码，逐一核对目标链接。视频号和抖音专用码分别用微信和抖音核对。更新账号时同步核对 README 中的链接与文字。
+## 更新社交账号和二维码
 
-主页只展示公开账号信息，不包含表格中的绑定手机号、运营商、登录邮箱等管理信息。
+- 主页每行三张独立卡片，桌面和手机都可点。小红书、视频号、微信号在第一排。视频号和微信号点击打开各自大图。第二排是即刻、公众号、抖音，第三排是哔哩哔哩、X 和 YouTube。
+- 在确认 YouTube 主页前保留明确标注的同名搜索。拿到频道地址后同时更换搜索卡片和文字链接。
+- 标准码从原件解码后重建，四周至少保留四个模块的白边。视频号保留微信专用码原图和头像，按比例缩放。更新时检查单独卡片、高清图与合图的扫码结果，使用平台 App 实测。
+- 调整布局时，单张卡片的 `width` 和同一行的空白合计不要超过可用宽度。文字清单放在 `<details>` 里，保留一行一个入口，方便复制和无图访问。
+- `assets/` 和 `scripts/build_follow_banner.py` 保留旧版素材与生成逻辑。当前主页不读取旧长图及 `assets/accounts/banner.json`。替换新图请按上节操作。
 
-## 自动统计
-
-工作流每天北京时间 08:17 更新，也可以到仓库的 **Actions → Update profile stats → Run workflow** 手动运行。只改写 `STATS-START` 与 `STATS-END` 之间的徽章，请保留这两个标记。
-
-统计采用 GitHub 公开 API：所有公开非 Fork 仓库的 Star 总和、关注者数量、公开非 Fork 仓库数量。它们不会复制参考作者的数据，也不包含私有项目。工作流只使用 GitHub 自动提供的 `GITHUB_TOKEN`，无需填写个人访问令牌。
-
-如果 GitHub 因长时间没有仓库活动而暂停定时任务，可到 Actions 重新启用。Fork 仓库首次需要启用工作流。
-
-## 通过 GitHub 网页维护
-
-打开仓库 → 点开 `README.md` → 铅笔编辑 → Preview 预览 → Commit changes。上传图片用 **Add file → Upload files**。修改默认分支后刷新个人主页即可看到结果。
-
-## 在本地维护
+## 发布前后
 
 ```bash
-cd /Users/zhoumenglin/github/belalee-ai
-
-git pull --rebase origin main
-# 修改 README.md，放入自己的图片
-
-git add README.md assets
-git commit -m "Update profile content"
-git push origin main
+git status -sb
+git fetch origin
+git diff --check
+python3 scripts/check_profile.py --online
 ```
 
-提交前先拉取，因为自动统计也可能更新 README。需要开分支时，推送目标始终是自己的 `origin`。本地已关闭 Fork 向上游仓库推送的地址。
+确认当前分支和远端没有未合并的提交，再只暂存本次修改。编辑后在 Chrome 打开 [GitHub 主页](https://github.com/belalee-ai)，检查首屏、窄屏换行、图片代理和项目入口。撤回图片改动时把 README 改回历史文件名即可。
 
-## 哪些展示不由 README 控制
+### 自动统计
 
-左侧头像、显示名、Bio、位置和社交链接在 GitHub **Settings → Public profile** 中设置。下方仓库卡片可以通过个人主页的 **Customize your pins** 选择，最多六项。主页仓库本身不需要启用 GitHub Pages。
-
-## 结构来源
-
-本仓库 Fork 自 [alchaincyf/alchaincyf](https://github.com/alchaincyf/alchaincyf)，参考其「个人横幅、统计、近期项目、精选项目、工具、学习内容、社交账号」排版。当前版本已移除原作者的文案、图片、账号、推广内容与一次性广告清理任务，并独立重写统计逻辑。Fork 的历史提交仍保留上游记录。
+既有工作流 [Update profile stats](.github/workflows/update-stats.yml) 按北京时间每天 08:17 的计划运行，也可在 Actions 手动触发。只更新 `STATS-START` 和 `STATS-END` 之间的三个徽章。统计范围为本人公开且非 Fork 的仓库、它们的 Star 总和及账号关注人数。徽章配色由 [统计脚本](scripts/update_stats.py) 管理。
