@@ -60,6 +60,14 @@
 ## 最近在做
 
 <!-- WORKS-START -->
+<a href="https://2026-music-gallery.belaleeai.com/"><img src="https://cdn.belaleeai.com/github-profile/bela-records-48da70350e.webp" alt="2026 年度唱片集 · Bela Records · 打开唱片盒，用 12 首歌重听这一年" width="100%"></a>
+
+我给 2026 年的每个月挑了一首歌。点「年度复盘」从一月听到十二月，也可以挑一张唱片签上名，和一封信一起送给朋友。
+
+[🎧 **打开唱片集**](https://2026-music-gallery.belaleeai.com/) · [拆开示例礼盒][records-gift] · [源码](https://github.com/belalee-ai/bela-music-gallery)
+
+[records-gift]: https://2026-music-gallery.belaleeai.com/#gift=z.RVDLbtNAFP2Xy_b6NTOxa-_4A_auhaaO3UYkccg4iUQUqVQ0qqCUFoFSWlWlKpFYtKQLQiCP9mOIHWeVX4BJIlhdzT3nzLnnNKEOjoEQR-BAcvcuHV0BQlgFB-anD8ngAhC2JXTyNdm_XYwP04OT9KKbHnWnk8-_d_cAQcTgQINXS0rEnwFCIQ8O0DwvNDgg5AU4bhMkJ9m_yQY9QODgwGzYz773ZsMHQHgODmQPp9m3u-S-M9-7Tm-ukvHu_MOnbNBLjjuL8eVmOflyNht9nA7byfl58vZlctCev79cjA83y-ntddKdZP0f05-v0_4gu_81O3uVdrrZ8WR1oA8O-FE9qApNJ0pYKxbVSnkbEGp_fXfiuCIcTeO1fCFShCiqhbhWDoTKK5VioPpRSVstFC5EEAvtsSQ-qQb1QtAgxNDqTKOhRi0tNDQaUis0mK4Qyw4Vf4sHSm6L2Yqlc90PbYOaJtdKL3j41GDUtohODJPYlFgWY7ZaKdaEyrmvVtQSk935Ynl5HEdl2bOs8Gj0L2I26MnEb9qAsNMAp7kM-si3GacbK77rusREqnvoUgOJLaeFZMNDlxEklpw6UmO1p0xOHWnOw7XOQ_e_MoeGVFJT_rBETCRSywwk5hqxlghhSCWX2EilC12_qY1UMllOunheq-W1_gA
+
 <a href="https://2026life.belaleeai.com/"><img src="https://cdn.belaleeai.com/github-profile/life-archive-0a322720e8.webp" alt="2026 人生存档 · 打开旧电脑，和 12 岁的自己聊聊这一年" width="100%"></a>
 
 我把 2008 年的电脑搬回了浏览器。点开「给长大的我」，聊聊这一年，再把回忆刻成光盘。
