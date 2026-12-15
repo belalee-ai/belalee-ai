@@ -3,7 +3,7 @@
 <picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-bela-0c5b0d51e4.webp"><img src="https://cdn.belaleeai.com/github-profile/bela-29925a0a7e.webp" alt="李贝拉 Bela · AI 科技创作者 · 向未来多走半步 · 个人网站 belalee.com 筹备中" width="100%"></picture>
 
 <p align="center">
-  <a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><b>知识库</b></a>  ·  <a href="#自媒体账号"><b>联系</b></a>  ·  <a href="https://github.com/belalee-ai/bela-skills"><b>Skills</b></a>  ·  <a href="https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh"><b>课件</b></a>  ·  <a href="#最近在做"><b>作品</b></a>  ·  <a href="#掌上游乐场"><b>小工具</b></a>
+  <a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><b>知识库</b></a>  ·  <a href="#自媒体账号"><b>联系</b></a>  ·  <a href="https://github.com/belalee-ai/bela-skills"><b>Skills</b></a>  ·  <a href="https://belalee-ai.feishu.cn/wiki/QOIRwwIRViC3OvkzdVJcEqWBnlh"><b>课件</b></a>  ·  <a href="#最近在做"><b>作品</b></a>  ·  <a href="#掌上游乐场"><b>小工具</b></a>  ·  <a href="https://github.com/belalee-ai/belalee-ai/blob/main/README.en.md"><b>English</b></a>
 </p>
 
 <a href="https://belalee-ai.feishu.cn/wiki/R21swZia3imfOGkLSU3cmGRKnVg"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 959px)" srcset="https://cdn.belaleeai.com/github-profile/small-knowledge-rsi-b14951ba8d.webp"><img src="https://cdn.belaleeai.com/github-profile/knowledge-rsi-285e9d7479.webp" alt="飞书知识库 · 李贝拉Bela｜知识RSI · 查看最近 7 天收录的精选文章" width="100%"></picture></a>
