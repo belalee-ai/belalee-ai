@@ -90,7 +90,9 @@
 
 <a href="https://xhs.belaleeai.com/apps/squeeze/"><img src="https://cdn.belaleeai.com/github-profile/mini-apps-a26bc872f2.webp" alt="掌上游乐场 · 点图试玩解压捏捏" width="100%"></a>
 
-我做了 7 个等咖啡时就能玩的小作品。用手机点名字直接玩，电脑上点开后扫码。
+我做了 8 个等咖啡时就能玩的小作品。手机点名字就能玩，电脑点开后扫码。
+
+📺 [**跨年看点啥**](https://xhs.belaleeai.com/apps/new-year-movie/) · 想和《老友记》里的六个人一起倒数？我把 61 部片子和演出装进了老电视，还给其中 16 部标了几点按下播放。
 
 🎮 [**解压捏捏**](https://xhs.belaleeai.com/apps/squeeze/) · [**霓虹打砖块**](https://xhs.belaleeai.com/apps/breakout/)
 

@@ -91,7 +91,9 @@ My third-edition resume as an interactive e-zine. Hit the power button, explore 
 
 <a href="https://xhs.belaleeai.com/apps/squeeze/"><img src="https://cdn.belaleeai.com/github-profile/mini-apps-a26bc872f2.webp" alt="Pocket Playground · Tap to try 3D Squishy Stress Relief" width="100%"></a>
 
-Seven bite-sized web toys built for coffee breaks. Tap a title directly on mobile, or scan the QR code on desktop.
+I made eight little things to play while you wait for your coffee. Tap a title on your phone, or open it on a computer and scan the QR code.
+
+📺 [**What to Watch on New Year’s Eve**](https://xhs.belaleeai.com/apps/new-year-movie/) · Flip through 61 picks on a vintage TV. For 16 of them, I’ve worked out when to press play so a favorite scene lands at midnight.
 
 🎮 [**Squishy Stress Relief**](https://xhs.belaleeai.com/apps/squeeze/) · [**Neon Breaker**](https://xhs.belaleeai.com/apps/breakout/)
 
